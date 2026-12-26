@@ -7,9 +7,6 @@ import { buildStreaksData } from "./services/buildStreaksData";
 import { extractPost } from "./services/extractPost";
 import { putStatsJson } from "./storage/stats";
 
-import "temporal-polyfill-lite/global";
-import "temporal-polyfill-lite/types/global";
-
 const app = new Hono<{ Bindings: Env }>();
 
 app.use("/api/*", async (c, next) => {
@@ -19,7 +16,7 @@ app.use("/api/*", async (c, next) => {
 });
 
 app.post("/api/add-url", async (c) => {
-  const { url } = await c.req.json();
+  const { url } = await c.req.json<{ url: string }>();
 
   const post = extractPost(url);
 

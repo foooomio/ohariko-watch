@@ -6,7 +6,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ohariko-watch",
   "main": "worker/index.ts",
-  "compatibility_date": "2026-06-15",
+  "compatibility_date": "2026-12-17",
   "workers_dev": true,
   "preview_urls": true,
   "routes": [

@@ -1,6 +1,6 @@
 import { useSuspenseQuery } from "@tanstack/react-query";
 import type { EChartsOption } from "echarts";
-import ReactEChartsCore from "echarts-for-react/esm/core";
+import ReactEChartsCore from "echarts-for-react/lib/core";
 
 import { echarts } from "@/lib/echarts";
 import { postsOptions } from "@/queries/stats";
